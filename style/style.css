@@ -1,0 +1,486 @@
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&display=swap');
+@import url('https://fonts.googleapis.com/css2?family=Bebas+Neue&family=Open+Sans:ital,wght@0,300..800;1,300..800&display=swap');
+* {
+    margin: 0;
+    padding: 0;
+}
+.main-nav {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    background-color: rgb(245, 203, 0);
+    padding: 20px 70px;
+}
+.main-nav div {
+    display: flex;
+    gap: 30px;
+}
+a {
+    text-decoration: none;
+    color: black;
+    font-size: 20px;
+    font-weight: bold;
+}
+.hero-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    padding: 50px 70px;
+    flex-wrap: wrap;
+    padding-bottom: 200px;
+}
+.hero-section div {
+    width: 500px;
+}
+.hero-section img {
+    width: 700px;
+    height: 500px;
+}
+.hero-section h1 {
+    width: 450px;
+    font-size: 100px;
+    margin-bottom: 20px;
+    font-weight: lighter;
+    font-family: 'Bebas Neue';
+    line-height: 1;
+}
+.hero-section p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-family: 'Open Sans';
+}
+.cta-button {
+    padding: 10px 20px;
+    font-size: 20px;
+    border: none;
+    background-color: #f5c400;
+    font-weight: bold;
+}
+.mid-content {
+    position: relative;
+    background-color: #e8e8e8;
+    margin: -80px auto;
+    width: 80%;
+    z-index: 10;
+    border-radius: 5px;
+}
+.inner-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 40px;
+}
+.mid-text h2 {
+    color: #f5c400;
+    font-size: 40px;
+    font-family: 'Open Sans';
+    line-height: 1.2;
+}
+.mid-text p {
+    color: #333;
+    width: 300px;
+    font-family: 'Open Sans';
+}
+.charts {
+    display: flex;
+    gap: 40px;
+    align-items: center;
+}
+.charts img {
+    width: 160px;
+    height: auto;
+}
+.feature-section {
+    background-color: #f5c400;
+    display: flex;
+    padding: 150px 70px;
+    justify-content: center;
+}
+.feature-text {
+    max-width: 400px;
+    margin-right: 50px;
+    flex-direction: column;
+    gap: 20px;
+}
+.feature-text h1 {
+    font-size: 90px;
+    font-family: 'Bebas Neue';
+    line-height: 1;
+    margin-bottom: 20px;
+    width: 500px;
+}
+.feature-text p {
+    font-size: 20px;
+    margin-bottom: 20px;
+    font-family: 'Open Sans';
+}
+.secondary-cta {
+    padding: 10px 20px;
+    font-size: 20px;
+    border: none;
+    background-color: black;
+    color: white;
+    cursor: pointer;
+    font-weight: bold;
+}
+.feature-section img {
+    margin-top: 100px;
+}
+.info-card {
+    display: flex;
+    justify-content: center;
+    padding: 80px 0;
+}
+.card-container {
+    display: flex;
+    width: 1000px;
+    background: #eaeaea;
+    border-radius: 6px;
+}
+.card-img img {
+    width: 500px;
+    height: 100%;
+}
+.card-details {
+    padding: 50px 40px;
+    flex-direction: column;
+    justify-content: center;
+}
+.card-details h2 {
+    font-size: 90px;
+    font-family: 'Bebas Neue';
+    color: #ffc600;
+    margin-bottom: 20px;
+}
+.card-details p {
+    color: #333;
+    font-size: 15px;
+    line-height: 1.6;
+    margin-bottom: 25px;
+    font-family: 'Open Sans';
+}
+.action-btn {
+    background: #000;
+    color: #fff;
+    border: none;
+    padding: 10px 25px;
+    margin-bottom: 10px;
+}
+.about-section {
+    background-color: black;
+    padding: 90px 70px;
+    color: white;
+    text-align: center;
+}
+.about-section h1 {
+    font-size: 60px;
+    margin-bottom: 20px;
+    font-family: 'Bebas Neue';
+    color: #f5c400;
+}
+.about-section p {
+    font-size: 20px;
+    font-family: 'Open Sans';
+}
+.about-section div {
+    width: 800px;
+    margin: 0 auto;
+}
+.about-section img {
+    margin: 50px 0;
+}
+.team-section {
+    padding: 80px 70px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+}
+.team-info {
+    width: 500px;
+    flex-direction: column;
+}
+.team-info h1 {
+    width: 550px;
+    font-size: 100px;
+    margin-bottom: 20px;
+    font-weight: lighter;
+    font-family: 'Bebas Neue';
+}
+.team-info p {
+    font-size: 20px;
+    line-height: 1.2;
+    margin-bottom: 20px;
+    font-family: 'Open Sans';
+}
+.trial-section {
+    padding: 80px 30px;
+    display: flex;
+    justify-content: space-evenly;
+    align-items: center;
+    background-color: #e8e8e8;
+}
+.trial-section img {
+    width: 400px;
+    height: auto;
+}
+.subscribe-section {
+    display: flex;
+    align-items: center;
+    justify-content: space-evenly;
+    background: white;
+    padding: 70px 70px;
+}
+.form-container {
+    background: black;
+    color: white;
+    padding: 40px;
+    width: 600px;
+    box-sizing: border-box;
+}
+.form-container form {
+    display: flex;
+    flex-direction: column;
+}
+.form-row {
+    display: flex;
+    gap: 10px;
+}
+label {
+    display: block;
+    margin-top: 10px;
+    margin-bottom: 5px;
+}
+input, textarea {
+    width: 100%;
+    padding: 8px;
+    background: black;
+    border: 1px solid white;
+    color: white;
+}
+textarea {
+    height: 100px;
+}
+.form-container p {
+    font-size: 12px;
+    margin-top: 20px;
+    color: white;
+    line-height: 1.4;
+}
+.subscribe-text {
+    padding: 40px;
+    box-sizing: border-box;
+    width: 500px;
+}
+.subscribe-text h2 {
+    color: #ffc600;
+    font-size: 50px;
+    margin-bottom: 20px;
+    font-family: 'Bebas Neue';
+}
+.subscribe-text p {
+    font-size: 20px;
+    line-height: 1.5;
+    margin-bottom: 30px;
+    font-family: 'Open Sans';
+}
+.contact-section {
+    text-align: center;
+    padding: 70px 70px;
+    background-color: #f5c400;
+}
+.contact-text {
+    margin-bottom: 30px;
+}
+.contact-text h1 {
+    font-size: 60px;
+    font-family: 'Bebas Neue';
+}
+.contact-text p {
+    font-size: 20px;
+    font-family: 'Open Sans';
+}
+.contact-btn {
+    padding: 10px 20px;
+    margin-top: 30px;
+    font-size: 20px;
+    border: none;
+    background-color: black;
+    color: white;
+}
+.footer-links {
+    background: #000;
+    padding: 50px 80px;
+    align-items: flex-start;
+}
+.link-group {
+    display: flex;
+    gap: 80px;
+}
+.link-group a {
+    display: block;
+    color: #ffd700;
+    text-decoration: none;
+    margin-bottom: 10px;
+    font-size: 18px;
+    font-family: 'Open Sans';
+}
+.footer-links img {
+    margin-bottom: 50px;
+}
+.site-footer {
+    background: #000;
+    color: #ffd700;
+    padding: 0 40px;
+}
+.divider {
+    border-top: 1px solid #fff;
+    margin: 0 40px;
+}
+.footer-content {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+    padding: 20px 40px;
+    font-family: 'Open Sans';
+}
+.site-footer img {
+    background-color: #f5c400;
+    padding: 1px;
+}
+@media (max-width: 1279px) {
+    .hero-section div {
+        text-align: center;
+    }
+    .hero-section h1 {
+        margin-top: 20px;
+    }
+    .feature-section {
+        flex-wrap: wrap;
+        padding: 95px 20px;
+    }
+    .feature-text {
+        text-align: center;
+    }
+    .feature-section img {
+        margin-top: 30px;
+    }
+    .about-section img {
+        width: 100%;
+    }
+    .team-section {
+        flex-wrap: wrap;
+    }
+    .team-info {
+        text-align: center;
+    }
+    .trial-section {
+        flex-wrap: wrap;
+    }
+    .contact-section img {
+        width: 100%;
+    }
+}
+@media (max-width: 920px) {
+    .hero-section img {
+        width: 100%;
+        height: auto;
+        margin-top: 30px;
+    }
+    .mid-content {
+        width: 97%;
+    }
+    .inner-content {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    .feature-section img {
+        width: 100%;
+        height: auto;
+        margin-top: 30px;
+    }
+    .about-section div {
+        width: 100%;
+    }
+    .team-section img {
+        width: 100%;
+    }
+    .card-container {
+        text-align: center;
+        display: block;
+    }
+}
+@media (max-width: 768px) {
+    .hero-section {
+        padding: 50px 30px;
+    }
+    .hero-section div {
+        padding-bottom: 40px;
+    }
+    .hero-section img {
+        width: 90%;
+    }
+    .main-nav {
+        flex-direction: column;
+        gap: 20px;
+    }
+    .hero-section div {
+        width: 100%;
+    }
+    .feature-text h1 {
+        width: 100%;
+    }
+    .team-info h1 {
+        width: 100%;
+    }
+    .subscribe-section {
+        flex-wrap: wrap;
+        text-align: center;
+    }
+    .card-img img {
+        width: 100%;
+        height: auto;
+    }
+    .card-container {
+        width: 90%;
+        margin: 0 auto;
+    }
+}
+@media (max-width: 480px) {
+    .hero-section h1 {
+        width: 100%;
+    }
+    .main-nav div {
+        gap: 10px;
+    }
+    .charts {
+        flex-wrap: wrap;
+        justify-content: center;
+    }
+    .card-details h2 {
+        font-size: 60px;
+    }
+    .trial-section img {
+        width: 90%;
+        margin-top: 30px;
+    }
+    .subscribe-text {
+        padding: 10px;
+    }
+    .feature-text {
+        margin-right: 0;
+    }
+    .contact-section img {
+        width: 100%;
+    }
+    .subscribe-section {
+        padding: 30px 20px;
+    }
+    .footer-links {
+        padding: 30px 35px;
+        text-align: center;
+    }
+    .site-footer {
+        padding: 0 10px;
+    }
+}
